@@ -24,9 +24,9 @@ My end users are universities, so that they can see what I've done in Digitech. 
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about the way a website looks.
 
->I will address this by...
+>I will address this by not focusing too much on aesthetics, but still making sure it isn't bad to look at, and is easy to understand in terms of looks.
 
 ### Functionality
 >Functionality is about...
